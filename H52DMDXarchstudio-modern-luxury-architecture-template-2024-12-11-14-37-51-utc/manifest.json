@@ -1,0 +1,1081 @@
+{
+    "manifest_version": "1.0.23",
+    "title": "Archstudio Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "3.25.10",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/antstheme.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About Us",
+            "screenshot": "screenshots\/about-us.jpg",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/antstheme.com\/archstudio\/template-kit\/about-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/antstheme.com\/archstudio\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/antstheme.com\/archstudio\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Homepage",
+            "screenshot": "screenshots\/homepage.jpg",
+            "source": "templates\/homepage.json",
+            "preview_url": "https:\/\/antstheme.com\/archstudio\/template-kit\/homepage\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Our Team",
+            "screenshot": "screenshots\/our-team.jpg",
+            "source": "templates\/our-team.json",
+            "preview_url": "https:\/\/antstheme.com\/archstudio\/template-kit\/our-team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Project",
+            "screenshot": "screenshots\/project.jpg",
+            "source": "templates\/project.json",
+            "preview_url": "https:\/\/antstheme.com\/archstudio\/template-kit\/project\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Project Detail",
+            "screenshot": "screenshots\/project-detail.jpg",
+            "source": "templates\/project-detail.json",
+            "preview_url": "https:\/\/antstheme.com\/archstudio\/template-kit\/project-detail\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Service",
+            "screenshot": "screenshots\/service.jpg",
+            "source": "templates\/service.json",
+            "preview_url": "https:\/\/antstheme.com\/archstudio\/template-kit\/service\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Service Detail",
+            "screenshot": "screenshots\/service-detail.jpg",
+            "source": "templates\/service-detail.json",
+            "preview_url": "https:\/\/antstheme.com\/archstudio\/template-kit\/service-detail\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog Detail",
+            "screenshot": "screenshots\/blog-detail.jpg",
+            "source": "templates\/blog-detail.json",
+            "preview_url": "https:\/\/antstheme.com\/archstudio\/template-kit\/blog-detail\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/antstheme.com\/archstudio\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/antstheme.com\/archstudio\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact Form",
+            "screenshot": "screenshots\/contact-form.jpg",
+            "source": "templates\/contact-form.json",
+            "preview_url": "https:\/\/antstheme.com\/archstudio\/template-kit\/contact-form\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor Addon Elements",
+            "version": "1.13.10",
+            "file": "addon-elements-for-elementor-page-builder\/elementor-addon-elements.php",
+            "author": "WPVibes"
+        },
+        {
+            "name": "ElementsKit Lite",
+            "version": "3.3.2",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.25.10",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Ultimate Addons for Elementor - Lite",
+            "version": "2.0.3",
+            "file": "header-footer-elementor\/header-footer-elementor.php",
+            "author": "Brainstorm Force"
+        },
+        {
+            "name": "MetForm",
+            "version": "3.9.1",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        }
+    ],
+    "images": [
+        {
+            "filename": "Abstract-ceiling-of-the-Daxing-Airport.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/12\/Abstract-ceiling-of-the-Daxing-Airport-800x466.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/project.json",
+                    "name": "Project"
+                },
+                {
+                    "source": "templates\/project-detail.json",
+                    "name": "Project Detail"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                },
+                {
+                    "source": "templates\/blog-detail.json",
+                    "name": "Blog Detail"
+                }
+            ],
+            "filesize": 223104,
+            "dimensions": [
+                1440,
+                838
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/abstract-ceiling-of-the-daxing-airport-LSA9W74"
+        },
+        {
+            "filename": "right.png",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/right.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 1440,
+            "dimensions": [
+                76,
+                76
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "beautiful-fit-young-woman-jogger-is-running-outdoo-2024-10-18-08-15-45-utc-1.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/beautiful-fit-young-woman-jogger-is-running-outdoo-2024-10-18-08-15-45-utc-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/project-detail.json",
+                    "name": "Project Detail"
+                }
+            ],
+            "filesize": 154576,
+            "dimensions": [
+                1800,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/beautiful-fit-young-woman-jogger-is-running-outdoo-JKFUZJU"
+        },
+        {
+            "filename": "education-city-mosque-in-doha-qatar-2024-07-09-00-29-59-utc-1.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/education-city-mosque-in-doha-qatar-2024-07-09-00-29-59-utc-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/project-detail.json",
+                    "name": "Project Detail"
+                }
+            ],
+            "filesize": 158048,
+            "dimensions": [
+                1800,
+                1201
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/education-city-mosque-in-doha-qatar-E9HZA3R"
+        },
+        {
+            "filename": "minimal-2023-11-27-05-25-50-utc-2.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/minimal-2023-11-27-05-25-50-utc-2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                }
+            ],
+            "filesize": 149638,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/minimal-YXFVGDX"
+        },
+        {
+            "filename": "design-studio-architect-creative-occupation-bluepr-2023-11-27-05-36-55-utc-1.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/design-studio-architect-creative-occupation-bluepr-2023-11-27-05-36-55-utc-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 86706,
+            "dimensions": [
+                1800,
+                1013
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/design-studio-architect-creative-occupation-bluepr-P9V9TKS"
+        },
+        {
+            "filename": "an-architect-working-and-discussing-about-an-archi-2023-11-27-05-17-45-utc-1.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/an-architect-working-and-discussing-about-an-archi-2023-11-27-05-17-45-utc-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 92101,
+            "dimensions": [
+                1800,
+                1012
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/an-architect-working-and-discussing-about-an-archi-5JGBFAG"
+        },
+        {
+            "filename": "portrait-of-serious-professional-architect-in-hard-2024-11-01-06-04-35-utc-1.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/portrait-of-serious-professional-architect-in-hard-2024-11-01-06-04-35-utc-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 83098,
+            "dimensions": [
+                1800,
+                1013
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/portrait-of-serious-professional-architect-in-hard-XWMMAPD"
+        },
+        {
+            "filename": "beatiful-business-woman-engineer-is-standing-with-2023-11-27-05-19-38-utc-1.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/beatiful-business-woman-engineer-is-standing-with-2023-11-27-05-19-38-utc-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 96110,
+            "dimensions": [
+                1800,
+                1012
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/beatiful-business-woman-engineer-is-standing-with--AKRQR4V"
+        },
+        {
+            "filename": "psychologist-sitting-in-office-2023-11-27-04-49-01-utc.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/psychologist-sitting-in-office-2023-11-27-04-49-01-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 29807,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/psychologist-sitting-in-office-6N5UQWL"
+        },
+        {
+            "filename": "portrait-of-a-confident-young-businesswoman-standi-2023-11-27-05-31-47-utc.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/portrait-of-a-confident-young-businesswoman-standi-2023-11-27-05-31-47-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 22219,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/portrait-of-a-confident-young-businesswoman-standi-VFNH2HP"
+        },
+        {
+            "filename": "confident-handsome-asian-businessman-standing-at-c-2023-12-14-04-20-57-utc.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/confident-handsome-asian-businessman-standing-at-c-2023-12-14-04-20-57-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 23684,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/confident-handsome-asian-businessman-standing-at-c-WKTB7GU"
+        },
+        {
+            "filename": "Abstract-modern-building-against-the-blue-sky-in-San-Francisco.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/Abstract-modern-building-against-the-blue-sky-in-San-Francisco.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 21648,
+            "dimensions": [
+                479,
+                517
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/abstract-modern-building-against-the-blue-sky-in-s-BEZWVAE"
+        },
+        {
+            "filename": "Building-White-Concrete-Wall-with-Geometric-Triangle-View-Against-Blue-SkyCloud-Background.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/Building-White-Concrete-Wall-with-Geometric-Triangle-View-Against-Blue-SkyCloud-Background.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 8855,
+            "dimensions": [
+                479,
+                517
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/building-white-concrete-wall-with-geometric-triang-6FSK4P7"
+        },
+        {
+            "filename": "Low-angle-shot-of-an-edge-of-high-rise-modern-building-against-a-blue-sky.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/Low-angle-shot-of-an-edge-of-high-rise-modern-building-against-a-blue-sky.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 18911,
+            "dimensions": [
+                479,
+                517
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/low-angle-shot-of-an-edge-of-high-rise-modern-buil-NPJNP2Z"
+        },
+        {
+            "filename": "abstract-modern-building-against-the-blue-sky-in-s-2023-11-29-21-24-10-utc.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/abstract-modern-building-against-the-blue-sky-in-s-2023-11-29-21-24-10-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 148502,
+            "dimensions": [
+                1800,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/abstract-modern-building-against-the-blue-sky-in-s-BEZWVAE"
+        },
+        {
+            "filename": "building-white-concrete-wall-with-geometric-triang-2024-10-30-17-56-24-utc.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/building-white-concrete-wall-with-geometric-triang-2024-10-30-17-56-24-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 41662,
+            "dimensions": [
+                1800,
+                1052
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/building-white-concrete-wall-with-geometric-triang-6FSK4P7"
+        },
+        {
+            "filename": "minimal-lifestyle-2023-11-27-05-01-13-utc.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/minimal-lifestyle-2023-11-27-05-01-13-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 143364,
+            "dimensions": [
+                1800,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/minimal-lifestyle-ZZSTN5P"
+        },
+        {
+            "filename": "Vector-5.png",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/Vector-5.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                }
+            ],
+            "filesize": 787,
+            "dimensions": [
+                52,
+                42
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "Vector-4.png",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/Vector-4.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                }
+            ],
+            "filesize": 983,
+            "dimensions": [
+                42,
+                34
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "Vector-3.png",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/Vector-3.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                }
+            ],
+            "filesize": 611,
+            "dimensions": [
+                47,
+                33
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "Vector-2.png",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/Vector-2.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                }
+            ],
+            "filesize": 784,
+            "dimensions": [
+                47,
+                47
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "woman-on-the-stairs-2023-11-27-05-01-24-utc-2.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/woman-on-the-stairs-2023-11-27-05-01-24-utc-2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 86391,
+            "dimensions": [
+                830,
+                1245
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/woman-on-the-stairs-6YVN77M"
+        },
+        {
+            "filename": "low-angle-shot-of-an-edge-of-high-rise-modern-buil-2023-11-27-04-53-23-utc-1-1.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/low-angle-shot-of-an-edge-of-high-rise-modern-buil-2023-11-27-04-53-23-utc-1-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 73693,
+            "dimensions": [
+                840,
+                1260
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/low-angle-shot-of-an-edge-of-high-rise-modern-buil-NPJNP2Z"
+        },
+        {
+            "filename": "beautiful-fit-young-woman-jogger-is-running-outdoo-2024-10-18-08-16-40-utc-1.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/beautiful-fit-young-woman-jogger-is-running-outdoo-2024-10-18-08-16-40-utc-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 82065,
+            "dimensions": [
+                840,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/beautiful-fit-young-woman-jogger-is-running-outdoo-M4XK9ZY"
+        },
+        {
+            "filename": "happy-male-office-worker-in-formal-suit-holding-ta-2023-11-27-04-54-41-utc.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/happy-male-office-worker-in-formal-suit-holding-ta-2023-11-27-04-54-41-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 21482,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/happy-male-office-worker-in-formal-suit-holding-ta-7NTDH66"
+        },
+        {
+            "filename": "portrait-of-young-handsome-businessman-2023-11-27-04-54-34-utc.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/portrait-of-young-handsome-businessman-2023-11-27-04-54-34-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 21184,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/portrait-of-young-handsome-businessman-YUQSHXS"
+        },
+        {
+            "filename": "caucasian-businesswoman-in-a-large-empty-raw-offic-2023-11-27-04-51-23-utc.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/caucasian-businesswoman-in-a-large-empty-raw-offic-2023-11-27-04-51-23-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 22195,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/caucasian-businesswoman-in-a-large-empty-raw-offic-44X4P4U"
+        },
+        {
+            "filename": "woman-on-the-stairs-2023-11-27-05-01-24-utc.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/woman-on-the-stairs-2023-11-27-05-01-24-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/project.json",
+                    "name": "Project"
+                },
+                {
+                    "source": "templates\/project-detail.json",
+                    "name": "Project Detail"
+                }
+            ],
+            "filesize": 200337,
+            "dimensions": [
+                1800,
+                1245
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/woman-on-the-stairs-6YVN77M"
+        },
+        {
+            "filename": "an-architect-working-and-discussing-about-an-archi-2023-11-27-05-17-45-utc.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/an-architect-working-and-discussing-about-an-archi-2023-11-27-05-17-45-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/project.json",
+                    "name": "Project"
+                }
+            ],
+            "filesize": 104422,
+            "dimensions": [
+                1800,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/an-architect-working-and-discussing-about-an-archi-5JGBFAG"
+        },
+        {
+            "filename": "beautiful-fit-young-woman-jogger-is-running-outdoo-2024-10-18-08-16-40-utc-2.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/beautiful-fit-young-woman-jogger-is-running-outdoo-2024-10-18-08-16-40-utc-2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/project.json",
+                    "name": "Project"
+                },
+                {
+                    "source": "templates\/project-detail.json",
+                    "name": "Project Detail"
+                }
+            ],
+            "filesize": 146376,
+            "dimensions": [
+                1800,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/beautiful-fit-young-woman-jogger-is-running-outdoo-M4XK9ZY"
+        },
+        {
+            "filename": "young-hipster-man-with-hat-and-casual-clothing-hol-2023-11-27-05-34-19-utc.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/young-hipster-man-with-hat-and-casual-clothing-hol-2023-11-27-05-34-19-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/project.json",
+                    "name": "Project"
+                }
+            ],
+            "filesize": 114312,
+            "dimensions": [
+                1800,
+                1031
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/young-hipster-man-with-hat-and-casual-clothing-hol-XS27NUW"
+        },
+        {
+            "filename": "logoipsum-251.png",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/logoipsum-251.png",
+            "templates": [
+                {
+                    "source": "templates\/project.json",
+                    "name": "Project"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                }
+            ],
+            "filesize": 4091,
+            "dimensions": [
+                142,
+                42
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "logoipsum-212.png",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/logoipsum-212.png",
+            "templates": [
+                {
+                    "source": "templates\/project.json",
+                    "name": "Project"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                }
+            ],
+            "filesize": 1922,
+            "dimensions": [
+                132,
+                35
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "logoipsum-215.png",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/logoipsum-215.png",
+            "templates": [
+                {
+                    "source": "templates\/project.json",
+                    "name": "Project"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                }
+            ],
+            "filesize": 2643,
+            "dimensions": [
+                132,
+                40
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "logoipsum-239.png",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/logoipsum-239.png",
+            "templates": [
+                {
+                    "source": "templates\/project.json",
+                    "name": "Project"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                }
+            ],
+            "filesize": 3923,
+            "dimensions": [
+                154,
+                44
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "Home-Sketch-3.png",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/Home-Sketch-3.png",
+            "templates": [
+                {
+                    "source": "templates\/project-detail.json",
+                    "name": "Project Detail"
+                }
+            ],
+            "filesize": 241113,
+            "dimensions": [
+                663,
+                518
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/home-sketch-9X2S4E"
+        },
+        {
+            "filename": "contented-architect-feeling-satisfied-with-her-wor-2024-10-22-04-22-19-utc.jpg",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/contented-architect-feeling-satisfied-with-her-wor-2024-10-22-04-22-19-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/blog-detail.json",
+                    "name": "Blog Detail"
+                }
+            ],
+            "filesize": 171315,
+            "dimensions": [
+                1800,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/es\/contented-architect-feeling-satisfied-with-her-wor-DJ8AV7C"
+        },
+        {
+            "filename": "Logo.png",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/Logo.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 2507,
+            "dimensions": [
+                215,
+                83
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "logoipsum-280.png",
+            "thumbnail_url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/logoipsum-280.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 4247,
+            "dimensions": [
+                329,
+                148
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        }
+    ]
+}

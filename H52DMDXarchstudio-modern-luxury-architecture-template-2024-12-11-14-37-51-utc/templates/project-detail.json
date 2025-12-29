@@ -1,0 +1,509 @@
+{
+    "version": "0.4",
+    "title": "Project Detail",
+    "type": "page",
+    "metadata": {
+        "template_type": "single-page",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "elementor_canvas"
+    },
+    "content": [
+        {
+            "id": "5eadb42d",
+            "settings": {
+                "flex_direction": "column",
+                "background_background": "classic",
+                "background_image": {
+                    "url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/12\/Abstract-ceiling-of-the-Daxing-Airport.jpg",
+                    "id": 559,
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_position": "center center",
+                "background_attachment": "fixed",
+                "background_repeat": "no-repeat",
+                "background_size": "cover",
+                "background_overlay_background": "classic",
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": 0.7,
+                    "sizes": []
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "150",
+                    "right": "0",
+                    "bottom": "100",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_overlay_color": "globals\/colors?id=secondary"
+                },
+                "eae_slider_delay": "5000",
+                "gradient_color_list": [
+                    {
+                        "eae_animated_gradient_color": "#00a6d8",
+                        "_id": "cd9e719"
+                    },
+                    {
+                        "eae_animated_gradient_color": "#b800c9",
+                        "_id": "4cb0ac3"
+                    },
+                    {
+                        "eae_animated_gradient_color": "#e57600",
+                        "_id": "15641f2"
+                    }
+                ]
+            },
+            "elements": [
+                {
+                    "id": "43d8a510",
+                    "settings": {
+                        "title": "Project Detail",
+                        "align": "center",
+                        "__globals__": {
+                            "typography_typography": "globals\/typography?id=04510e1"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "heading",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "c694ed2",
+            "settings": {
+                "flex_direction": "column",
+                "eae_slider_delay": "5000",
+                "gradient_color_list": [
+                    {
+                        "eae_animated_gradient_color": "#00a6d8",
+                        "_id": "06787d3"
+                    },
+                    {
+                        "eae_animated_gradient_color": "#b800c9",
+                        "_id": "9eaae6b"
+                    },
+                    {
+                        "eae_animated_gradient_color": "#e57600",
+                        "_id": "0987f72"
+                    }
+                ],
+                "padding": {
+                    "unit": "px",
+                    "top": "150",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "100",
+                    "right": "30",
+                    "bottom": "0",
+                    "left": "30",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "50",
+                    "right": "20",
+                    "bottom": "0",
+                    "left": "20",
+                    "isLinked": false
+                },
+                "animation": "fadeInUp"
+            },
+            "elements": [
+                {
+                    "id": "3626fc43",
+                    "settings": {
+                        "content_width": "full",
+                        "eae_slider_delay": "5000",
+                        "gradient_color_list": [
+                            {
+                                "eae_animated_gradient_color": "#00a6d8",
+                                "_id": "f7bb057"
+                            },
+                            {
+                                "eae_animated_gradient_color": "#b800c9",
+                                "_id": "e69ca74"
+                            },
+                            {
+                                "eae_animated_gradient_color": "#e57600",
+                                "_id": "973ef90"
+                            }
+                        ]
+                    },
+                    "elements": [
+                        {
+                            "id": "54caab71",
+                            "settings": {
+                                "title": "New Central Park Estate",
+                                "align": "left",
+                                "__globals__": {
+                                    "typography_typography": "globals\/typography?id=3ca695c"
+                                },
+                                "align_mobile": "center",
+                                "_padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "2a6001a4",
+                            "settings": {
+                                "text": "Divider",
+                                "__globals__": {
+                                    "color": "globals\/colors?id=primary"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "divider",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "50e9a61a",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "eae_slider_delay": "5000",
+                        "gradient_color_list": [
+                            {
+                                "eae_animated_gradient_color": "#00a6d8",
+                                "_id": "f7bb057"
+                            },
+                            {
+                                "eae_animated_gradient_color": "#b800c9",
+                                "_id": "e69ca74"
+                            },
+                            {
+                                "eae_animated_gradient_color": "#e57600",
+                                "_id": "973ef90"
+                            }
+                        ],
+                        "padding_mobile": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "6dc41886",
+                            "settings": {
+                                "content_width": "full",
+                                "eae_slider_delay": "5000",
+                                "gradient_color_list": [
+                                    {
+                                        "eae_animated_gradient_color": "#00a6d8",
+                                        "_id": "e688390"
+                                    },
+                                    {
+                                        "eae_animated_gradient_color": "#b800c9",
+                                        "_id": "4d61ed5"
+                                    },
+                                    {
+                                        "eae_animated_gradient_color": "#e57600",
+                                        "_id": "89ca904"
+                                    }
+                                ]
+                            },
+                            "elements": [
+                                {
+                                    "id": "6721c158",
+                                    "settings": {
+                                        "title": "Construction Blueprint",
+                                        "__globals__": {
+                                            "typography_typography": "globals\/typography?id=bd84ac8"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "4a87a357",
+                                    "settings": {
+                                        "editor": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam et nisl id justo faucibus dictum. Maecenas euismod, tortor vel blandit luctus, elit ligula interdum risus, a malesuada arcu enim in justo<\/p>"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "1c42adf9",
+                                    "settings": {
+                                        "title": "Location",
+                                        "__globals__": {
+                                            "typography_typography": "globals\/typography?id=bd84ac8"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "78daa93a",
+                                    "settings": {
+                                        "editor": "<p>Central Park, Indonesia<\/p>"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "57cc5a8",
+                                    "settings": {
+                                        "title": "Size",
+                                        "__globals__": {
+                                            "typography_typography": "globals\/typography?id=bd84ac8"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "556fbb87",
+                                    "settings": {
+                                        "editor": "<p>1000m2 x 1500m2<\/p>"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "40170681",
+                            "settings": {
+                                "content_width": "full",
+                                "eae_slider_delay": "5000",
+                                "gradient_color_list": [
+                                    {
+                                        "eae_animated_gradient_color": "#00a6d8",
+                                        "_id": "e688390"
+                                    },
+                                    {
+                                        "eae_animated_gradient_color": "#b800c9",
+                                        "_id": "4d61ed5"
+                                    },
+                                    {
+                                        "eae_animated_gradient_color": "#e57600",
+                                        "_id": "89ca904"
+                                    }
+                                ]
+                            },
+                            "elements": [
+                                {
+                                    "id": "2c4d044b",
+                                    "settings": {
+                                        "image": {
+                                            "url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/Home-Sketch-3.png",
+                                            "id": 338,
+                                            "size": "",
+                                            "alt": "",
+                                            "source": "library"
+                                        },
+                                        "image_size": "full"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "image",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "47ef4519",
+            "settings": {
+                "flex_direction": "column",
+                "eae_slider_delay": "5000",
+                "gradient_color_list": [
+                    {
+                        "eae_animated_gradient_color": "#00a6d8",
+                        "_id": "06787d3"
+                    },
+                    {
+                        "eae_animated_gradient_color": "#b800c9",
+                        "_id": "9eaae6b"
+                    },
+                    {
+                        "eae_animated_gradient_color": "#e57600",
+                        "_id": "0987f72"
+                    }
+                ],
+                "padding": {
+                    "unit": "px",
+                    "top": "100",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "50",
+                    "right": "30",
+                    "bottom": "0",
+                    "left": "30",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "50",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "animation": "fadeInUp"
+            },
+            "elements": [
+                {
+                    "id": "547e7a1",
+                    "settings": {
+                        "content_width": "full",
+                        "eae_slider_delay": "5000",
+                        "gradient_color_list": [
+                            {
+                                "eae_animated_gradient_color": "#00a6d8",
+                                "_id": "f7bb057"
+                            },
+                            {
+                                "eae_animated_gradient_color": "#b800c9",
+                                "_id": "e69ca74"
+                            },
+                            {
+                                "eae_animated_gradient_color": "#e57600",
+                                "_id": "973ef90"
+                            }
+                        ]
+                    },
+                    "elements": [
+                        {
+                            "id": "d6594e3",
+                            "settings": {
+                                "title": "Gallery",
+                                "align": "left",
+                                "__globals__": {
+                                    "typography_typography": "globals\/typography?id=3ca695c"
+                                },
+                                "align_mobile": "center",
+                                "_padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "262d0af5",
+                            "settings": {
+                                "text": "Divider",
+                                "__globals__": {
+                                    "color": "globals\/colors?id=primary"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "divider",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "65a3c047",
+                            "settings": {
+                                "carousel": [
+                                    {
+                                        "id": 220,
+                                        "url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/beautiful-fit-young-woman-jogger-is-running-outdoo-2024-10-18-08-16-40-utc-2.jpg"
+                                    },
+                                    {
+                                        "id": 206,
+                                        "url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/woman-on-the-stairs-2023-11-27-05-01-24-utc.jpg"
+                                    },
+                                    {
+                                        "id": 222,
+                                        "url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/beautiful-fit-young-woman-jogger-is-running-outdoo-2024-10-18-08-15-45-utc-1.jpg"
+                                    },
+                                    {
+                                        "id": 223,
+                                        "url": "http:\/\/antstheme.com\/archstudio\/wp-content\/uploads\/sites\/7\/2024\/11\/education-city-mosque-in-doha-qatar-2024-07-09-00-29-59-utc-1.jpg"
+                                    }
+                                ],
+                                "thumbnail_size": "full",
+                                "slides_to_show": "3",
+                                "image_stretch": "yes",
+                                "image_spacing": "custom",
+                                "__globals__": {
+                                    "arrows_color": "globals\/colors?id=primary",
+                                    "dots_inactive_color": "globals\/colors?id=primary",
+                                    "dots_color": "globals\/colors?id=3c16e17"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image-carousel",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ]
+}
